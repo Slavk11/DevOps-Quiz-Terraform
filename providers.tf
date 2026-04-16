@@ -2,4 +2,4 @@ provider "yandex" {}
 
 provider "local" {}
 
-provider "external" {}g
+provider "external" {}
