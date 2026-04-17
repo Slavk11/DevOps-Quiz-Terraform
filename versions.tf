@@ -3,7 +3,7 @@ terraform {
 
   required_providers {
     yandex = {
-      source  = "yandex-cloud/yandex"
+      source = "yandex-cloud/yandex"
     }
 
     local = {
