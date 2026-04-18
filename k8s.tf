@@ -10,7 +10,13 @@ resource "yandex_iam_service_account" "k8s_node_sa" {
 
 resource "yandex_resourcemanager_folder_iam_member" "k8s_cluster_agent" {
   folder_id = var.folder_id
-  role      = "editor"
+  role      = "k8s.clusters.agent"
+  member    = "serviceAccount:${yandex_iam_service_account.k8s_cluster_sa.id}"
+}
+
+resource "yandex_resourcemanager_folder_iam_member" "k8s_cluster_vpc_public_admin" {
+  folder_id = var.folder_id
+  role      = "vpc.publicAdmin"
   member    = "serviceAccount:${yandex_iam_service_account.k8s_cluster_sa.id}"
 }
 
