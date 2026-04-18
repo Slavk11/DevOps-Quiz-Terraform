@@ -58,3 +58,14 @@ variable "node_memory" {
   type        = number
   default     = 4
 }
+
+variable "dns_zone_name" {
+  description = "Internal name of DNS zone resource"
+  type        = string
+  default     = "infra-project-hex-zone"
+}
+
+variable "domain_name" {
+  description = "Domain name with trailing dot"
+  type        = string
+}
