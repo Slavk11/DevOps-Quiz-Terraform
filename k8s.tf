@@ -20,6 +20,12 @@ resource "yandex_resourcemanager_folder_iam_member" "k8s_cluster_vpc_public_admi
   member    = "serviceAccount:${yandex_iam_service_account.k8s_cluster_sa.id}"
 }
 
+resource "yandex_resourcemanager_folder_iam_member" "k8s_cluster_lb_admin" {
+  folder_id = var.folder_id
+  role      = "load-balancer.admin"
+  member    = "serviceAccount:${yandex_iam_service_account.k8s_cluster_sa.id}"
+}
+
 resource "yandex_resourcemanager_folder_iam_member" "k8s_node_images_puller" {
   folder_id = var.folder_id
   role      = "container-registry.images.puller"
