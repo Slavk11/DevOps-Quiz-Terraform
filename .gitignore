@@ -18,4 +18,5 @@ override.tf.json
 kubeconfig
 kubeconfig.yaml
 service-account-key.json
-.DS_Store
+.DS_Storeyc-ci-registry-key.json
+yc-ci-registry-key.json
