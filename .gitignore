@@ -19,3 +19,4 @@ kubeconfig
 kubeconfig.yaml
 service-account-key.json
 .DS_Store
+yc-*-key.json
